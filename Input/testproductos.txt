@@ -1,0 +1,28 @@
+1	19026893	Closet Manchester 150 We
+1	882885876	Ropero Acai 2 Puertas Corredizas 2 Cajones con Espejo
+1	882885880	Ropero Acai 2 Puertas Corredizas 2 Cajones con Espejo
+1	17090249	Ropero Amatista 6 Puertas 2 Cajones
+1	882947889	Ropero Genoa 2 Puertas
+1	882947933	Ropero Genoa 2 Puertas
+1	883408410	Ropero Genoa 2 Puertas
+1	883529901	Ropero Guaruja 6 Puertas 4 Cajones con Espejo
+1	883529906	Ropero Guaruja 6 Puertas 4 Cajones con Espejo
+1	883529909	Ropero Guaruja 6 Puertas 4 Cajones con Espejo
+1	883529908	Ropero New Murano 10 Puertas 3 Cajones
+1	883529921	Ropero New Murano 10 Puertas 3 Cajones
+1	883488621	Ropero Perú 3 Puertas Corredizas 2 Cajones Con Espejo
+1	883488624	Ropero Perú 3 Puertas Corredizas 2 Cajones Con Espejo
+1	883488634	Ropero Perú 3 Puertas Corredizas 2 Cajones Con Espejo
+1	883488638	Ropero Perú 3 Puertas Corredizas 2 Cajones Con Espejo
+1	882947917	Ropero Reversible Padua 3 Puertas Corredizas 2 Cajones
+1	882810902	Ropero Salvador 3 Puertas Corredizas 2 Cajones con Espejo
+1	882810904	Ropero Salvador 3 Puertas Corredizas 2 Cajones con Espejo
+1	882810905	Ropero Salvador 3 Puertas Corredizas 2 Cajones con Espejo
+1	882947876	Ropero Siena 6 Puertas 2 Cajones
+1	882947922	Ropero Siena 6 Puertas 2 Cajones
+1	882947936	Ropero Siena 6 Puertas 2 Cajones
+1	883408412	Ropero Siena 6 Puertas 2 Cajones
+1	882950375	Ropero Trento 6 Puertas 2 Cajones
+1	882950376	Ropero Trento 6 Puertas 2 Cajones
+1	883025864	Ropero Trento 6 Puertas 2 Cajones
+1	883408409	Ropero Trento 6 Puertas 2 Cajones

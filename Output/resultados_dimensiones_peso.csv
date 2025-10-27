@@ -1,0 +1,105 @@
+Hora de inicio,2025-10-24 18:03:32
+Hora de finalizacion,2025-10-24 18:04:07
+Total de productos procesados,28
+Total de paquetes individuales,70
+Total de productos con error,0
+order_id,product_id,Nombre,Paquete_N,Ancho(cm),Largo(cm),Alto(cm),Peso(kg),Volumen(dm³)
+1,19026893,Closet Manchester 150 We,1 de 2,156.00,50.00,10.00,25.00,78.00
+1,19026893,Closet Manchester 150 We,2 de 2,156.00,50.00,8.00,20.00,62.40
+1,19026893,Closet Manchester 150 We,Paquete completo,156.00,50.00,18.00,45.00,140.40
+1,882885876,Ropero Acai 2 Puertas Corredizas 2 Cajones con Espejo,1 de 2,94.50,183.50,11.50,38.00,199.42
+1,882885876,Ropero Acai 2 Puertas Corredizas 2 Cajones con Espejo,2 de 2,50.00,180.00,6.00,15.00,54.00
+1,882885876,Ropero Acai 2 Puertas Corredizas 2 Cajones con Espejo,Paquete completo,94.50,183.50,17.50,53.00,253.42
+1,882885880,Ropero Acai 2 Puertas Corredizas 2 Cajones con Espejo,1 de 2,94.50,183.50,11.50,38.00,199.42
+1,882885880,Ropero Acai 2 Puertas Corredizas 2 Cajones con Espejo,2 de 2,50.00,180.00,6.00,15.00,54.00
+1,882885880,Ropero Acai 2 Puertas Corredizas 2 Cajones con Espejo,Paquete completo,94.50,183.50,17.50,53.00,253.42
+1,17090249,Ropero Amatista 6 Puertas 2 Cajones,1 de 3,47.00,183.00,10.00,30.00,86.01
+1,17090249,Ropero Amatista 6 Puertas 2 Cajones,2 de 3,47.00,183.00,8.00,28.00,68.81
+1,17090249,Ropero Amatista 6 Puertas 2 Cajones,3 de 3,40.00,80.00,10.00,15.00,32.00
+1,17090249,Ropero Amatista 6 Puertas 2 Cajones,Paquete completo,47.00,183.00,28.00,73.00,186.82
+1,882947889,Ropero Genoa 2 Puertas,1 de 2,47.50,185.50,9.50,30.00,83.71
+1,882947889,Ropero Genoa 2 Puertas,2 de 2,47.50,185.50,9.50,28.00,83.71
+1,882947889,Ropero Genoa 2 Puertas,Paquete completo,47.50,185.50,19.00,58.00,167.41
+1,882947933,Ropero Genoa 2 Puertas,1 de 2,47.50,185.50,9.50,30.00,83.71
+1,882947933,Ropero Genoa 2 Puertas,2 de 2,47.50,185.50,9.50,28.00,83.71
+1,882947933,Ropero Genoa 2 Puertas,Paquete completo,47.50,185.50,19.00,58.00,167.41
+1,883408410,Ropero Genoa 2 Puertas,1 de 2,47.50,185.50,9.50,30.00,83.71
+1,883408410,Ropero Genoa 2 Puertas,2 de 2,47.50,185.50,9.50,28.00,83.71
+1,883408410,Ropero Genoa 2 Puertas,Paquete completo,47.50,185.50,19.00,58.00,167.41
+1,883529901,Ropero Guaruja 6 Puertas 4 Cajones con Espejo,1 de 3,48.50,185.50,9.50,32.60,85.47
+1,883529901,Ropero Guaruja 6 Puertas 4 Cajones con Espejo,2 de 3,48.50,185.50,9.50,31.20,85.47
+1,883529901,Ropero Guaruja 6 Puertas 4 Cajones con Espejo,3 de 3,48.50,93.50,11.50,20.40,52.15
+1,883529901,Ropero Guaruja 6 Puertas 4 Cajones con Espejo,Paquete completo,48.50,185.50,30.50,84.20,223.09
+1,883529906,Ropero Guaruja 6 Puertas 4 Cajones con Espejo,1 de 3,48.50,185.50,9.50,32.60,85.47
+1,883529906,Ropero Guaruja 6 Puertas 4 Cajones con Espejo,2 de 3,48.50,185.50,9.50,31.20,85.47
+1,883529906,Ropero Guaruja 6 Puertas 4 Cajones con Espejo,3 de 3,48.50,93.50,11.50,20.40,52.15
+1,883529906,Ropero Guaruja 6 Puertas 4 Cajones con Espejo,Paquete completo,48.50,185.50,30.50,84.20,223.09
+1,883529909,Ropero Guaruja 6 Puertas 4 Cajones con Espejo,1 de 3,48.50,185.50,9.50,32.60,85.47
+1,883529909,Ropero Guaruja 6 Puertas 4 Cajones con Espejo,2 de 3,48.50,185.50,9.50,31.20,85.47
+1,883529909,Ropero Guaruja 6 Puertas 4 Cajones con Espejo,3 de 3,48.50,93.50,11.50,20.40,52.15
+1,883529909,Ropero Guaruja 6 Puertas 4 Cajones con Espejo,Paquete completo,48.50,185.50,30.50,84.20,223.09
+1,883529908,Ropero New Murano 10 Puertas 3 Cajones,1 de 3,45.00,185.00,10.00,25.00,83.25
+1,883529908,Ropero New Murano 10 Puertas 3 Cajones,2 de 3,45.00,185.00,8.00,20.00,66.60
+1,883529908,Ropero New Murano 10 Puertas 3 Cajones,3 de 3,40.00,90.00,15.00,15.00,54.00
+1,883529908,Ropero New Murano 10 Puertas 3 Cajones,Paquete completo,45.00,185.00,33.00,60.00,203.85
+1,883529921,Ropero New Murano 10 Puertas 3 Cajones,1 de 3,45.00,185.00,10.00,25.00,83.25
+1,883529921,Ropero New Murano 10 Puertas 3 Cajones,2 de 3,45.00,185.00,8.00,20.00,66.60
+1,883529921,Ropero New Murano 10 Puertas 3 Cajones,3 de 3,40.00,90.00,15.00,15.00,54.00
+1,883529921,Ropero New Murano 10 Puertas 3 Cajones,Paquete completo,45.00,185.00,33.00,60.00,203.85
+1,883488621,Ropero Perú 3 Puertas Corredizas 2 Cajones Con Espejo,1 de 2,60.00,180.00,10.00,25.00,108.00
+1,883488621,Ropero Perú 3 Puertas Corredizas 2 Cajones Con Espejo,2 de 2,60.00,180.00,8.00,20.00,86.40
+1,883488621,Ropero Perú 3 Puertas Corredizas 2 Cajones Con Espejo,Paquete completo,60.00,180.00,18.00,45.00,194.40
+1,883488624,Ropero Perú 3 Puertas Corredizas 2 Cajones Con Espejo,1 de 2,60.00,180.00,10.00,25.00,108.00
+1,883488624,Ropero Perú 3 Puertas Corredizas 2 Cajones Con Espejo,2 de 2,60.00,180.00,8.00,20.00,86.40
+1,883488624,Ropero Perú 3 Puertas Corredizas 2 Cajones Con Espejo,Paquete completo,60.00,180.00,18.00,45.00,194.40
+1,883488634,Ropero Perú 3 Puertas Corredizas 2 Cajones Con Espejo,1 de 2,60.00,180.00,10.00,25.00,108.00
+1,883488634,Ropero Perú 3 Puertas Corredizas 2 Cajones Con Espejo,2 de 2,60.00,180.00,8.00,20.00,86.40
+1,883488634,Ropero Perú 3 Puertas Corredizas 2 Cajones Con Espejo,Paquete completo,60.00,180.00,18.00,45.00,194.40
+1,883488638,Ropero Perú 3 Puertas Corredizas 2 Cajones Con Espejo,1 de 2,60.00,180.00,10.00,25.00,108.00
+1,883488638,Ropero Perú 3 Puertas Corredizas 2 Cajones Con Espejo,2 de 2,60.00,180.00,8.00,20.00,86.40
+1,883488638,Ropero Perú 3 Puertas Corredizas 2 Cajones Con Espejo,Paquete completo,60.00,180.00,18.00,45.00,194.40
+1,882947917,Ropero Reversible Padua 3 Puertas Corredizas 2 Cajones,1 de 2,60.00,190.00,12.00,35.00,136.80
+1,882947917,Ropero Reversible Padua 3 Puertas Corredizas 2 Cajones,2 de 2,60.00,190.00,10.00,30.00,114.00
+1,882947917,Ropero Reversible Padua 3 Puertas Corredizas 2 Cajones,Paquete completo,60.00,190.00,22.00,65.00,250.80
+1,882810902,Ropero Salvador 3 Puertas Corredizas 2 Cajones con Espejo,1 de 2,120.00,200.00,15.00,35.00,360.00
+1,882810902,Ropero Salvador 3 Puertas Corredizas 2 Cajones con Espejo,2 de 2,60.00,180.00,10.00,25.00,108.00
+1,882810902,Ropero Salvador 3 Puertas Corredizas 2 Cajones con Espejo,Paquete completo,120.00,200.00,25.00,60.00,468.00
+1,882810904,Ropero Salvador 3 Puertas Corredizas 2 Cajones con Espejo,1 de 2,120.00,200.00,15.00,35.00,360.00
+1,882810904,Ropero Salvador 3 Puertas Corredizas 2 Cajones con Espejo,2 de 2,60.00,180.00,10.00,25.00,108.00
+1,882810904,Ropero Salvador 3 Puertas Corredizas 2 Cajones con Espejo,Paquete completo,120.00,200.00,25.00,60.00,468.00
+1,882810905,Ropero Salvador 3 Puertas Corredizas 2 Cajones con Espejo,1 de 2,120.00,200.00,15.00,35.00,360.00
+1,882810905,Ropero Salvador 3 Puertas Corredizas 2 Cajones con Espejo,2 de 2,60.00,180.00,10.00,25.00,108.00
+1,882810905,Ropero Salvador 3 Puertas Corredizas 2 Cajones con Espejo,Paquete completo,120.00,200.00,25.00,60.00,468.00
+1,882947876,Ropero Siena 6 Puertas 2 Cajones,1 de 3,47.50,185.50,10.50,25.00,92.52
+1,882947876,Ropero Siena 6 Puertas 2 Cajones,2 de 3,47.50,185.50,10.50,24.00,92.52
+1,882947876,Ropero Siena 6 Puertas 2 Cajones,3 de 3,40.00,90.00,8.00,10.00,28.80
+1,882947876,Ropero Siena 6 Puertas 2 Cajones,Paquete completo,47.50,185.50,29.00,59.00,213.84
+1,882947922,Ropero Siena 6 Puertas 2 Cajones,1 de 3,47.50,185.50,10.50,25.00,92.52
+1,882947922,Ropero Siena 6 Puertas 2 Cajones,2 de 3,47.50,185.50,10.50,24.00,92.52
+1,882947922,Ropero Siena 6 Puertas 2 Cajones,3 de 3,40.00,90.00,8.00,10.00,28.80
+1,882947922,Ropero Siena 6 Puertas 2 Cajones,Paquete completo,47.50,185.50,29.00,59.00,213.84
+1,882947936,Ropero Siena 6 Puertas 2 Cajones,1 de 3,47.50,185.50,10.50,25.00,92.52
+1,882947936,Ropero Siena 6 Puertas 2 Cajones,2 de 3,47.50,185.50,10.50,24.00,92.52
+1,882947936,Ropero Siena 6 Puertas 2 Cajones,3 de 3,40.00,90.00,8.00,10.00,28.80
+1,882947936,Ropero Siena 6 Puertas 2 Cajones,Paquete completo,47.50,185.50,29.00,59.00,213.84
+1,883408412,Ropero Siena 6 Puertas 2 Cajones,1 de 3,47.50,185.50,10.50,25.00,92.52
+1,883408412,Ropero Siena 6 Puertas 2 Cajones,2 de 3,47.50,185.50,10.50,24.00,92.52
+1,883408412,Ropero Siena 6 Puertas 2 Cajones,3 de 3,40.00,90.00,8.00,10.00,28.80
+1,883408412,Ropero Siena 6 Puertas 2 Cajones,Paquete completo,47.50,185.50,29.00,59.00,213.84
+1,882950375,Ropero Trento 6 Puertas 2 Cajones,1 de 3,47.50,185.50,7.50,28.50,66.08
+1,882950375,Ropero Trento 6 Puertas 2 Cajones,2 de 3,47.50,185.50,7.50,28.50,66.08
+1,882950375,Ropero Trento 6 Puertas 2 Cajones,3 de 3,47.50,185.50,6.50,25.50,57.27
+1,882950375,Ropero Trento 6 Puertas 2 Cajones,Paquete completo,47.50,185.50,21.50,82.50,189.44
+1,882950376,Ropero Trento 6 Puertas 2 Cajones,1 de 3,47.50,185.50,7.50,28.50,66.08
+1,882950376,Ropero Trento 6 Puertas 2 Cajones,2 de 3,47.50,185.50,7.50,28.50,66.08
+1,882950376,Ropero Trento 6 Puertas 2 Cajones,3 de 3,47.50,185.50,6.50,25.50,57.27
+1,882950376,Ropero Trento 6 Puertas 2 Cajones,Paquete completo,47.50,185.50,21.50,82.50,189.44
+1,883025864,Ropero Trento 6 Puertas 2 Cajones,1 de 3,47.50,185.50,7.50,28.50,66.08
+1,883025864,Ropero Trento 6 Puertas 2 Cajones,2 de 3,47.50,185.50,7.50,28.50,66.08
+1,883025864,Ropero Trento 6 Puertas 2 Cajones,3 de 3,47.50,185.50,6.50,25.50,57.27
+1,883025864,Ropero Trento 6 Puertas 2 Cajones,Paquete completo,47.50,185.50,21.50,82.50,189.44
+1,883408409,Ropero Trento 6 Puertas 2 Cajones,1 de 3,47.50,185.50,7.50,28.50,66.08
+1,883408409,Ropero Trento 6 Puertas 2 Cajones,2 de 3,47.50,185.50,7.50,28.50,66.08
+1,883408409,Ropero Trento 6 Puertas 2 Cajones,3 de 3,47.50,185.50,6.50,25.50,57.27
+1,883408409,Ropero Trento 6 Puertas 2 Cajones,Paquete completo,47.50,185.50,21.50,82.50,189.44
+1,TOTAL ORDEN,,Total Orden,156.00,200.00,666.50,1761.60,6458.77
